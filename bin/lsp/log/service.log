@@ -1,0 +1,578 @@
+[20:32:58.111][info] [#0:C:\Users\12896\Downloads\Synapse-Beta-main\Synapse-Beta-main\v3\Bootstrapper\bin\lsp\main.lua:54]: Lua Lsp startup, root: 	C:/Users/12896/Downloads/Synapse-Beta-main/Synapse-Beta-main/v3/Bootstrapper/bin/lsp
+[20:32:58.111][debug][#0:C:\Users\12896\Downloads\Synapse-Beta-main\Synapse-Beta-main\v3\Bootstrapper\bin\lsp\main.lua:55]: ROOT:	C:/Users/12896/Downloads/Synapse-Beta-main/Synapse-Beta-main/v3/Bootstrapper/bin/lsp
+[20:32:58.111][debug][#0:C:\Users\12896\Downloads\Synapse-Beta-main\Synapse-Beta-main\v3\Bootstrapper\bin\lsp\main.lua:56]: LOGPATH:	C:/Users/12896/Downloads/Synapse-Beta-main/Synapse-Beta-main/v3/Bootstrapper/bin/lsp/log
+[20:32:58.111][debug][#0:C:\Users\12896\Downloads\Synapse-Beta-main\Synapse-Beta-main\v3\Bootstrapper\bin\lsp\main.lua:57]: METAPATH:	C:/Users/12896/Downloads/Synapse-Beta-main/Synapse-Beta-main/v3/Bootstrapper/bin/lsp/meta
+[20:32:58.220][info] [#0:script\pub\pub.lua:48]: Create brave:	1
+[20:32:58.220][info] [#0:script\pub\pub.lua:48]: Create brave:	2
+[20:32:58.220][info] [#0:script\pub\pub.lua:48]: Create brave:	3
+[20:32:58.220][info] [#0:script\pub\pub.lua:48]: Create brave:	4
+[20:32:58.220][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 1.828 MB
+        # 00 : 1.828 MB
+        # 01 : 0.000 MB
+        # 02 : 0.000 MB
+        # 03 : 0.000 MB
+        # 04 : 0.000 MB
+    --------------- Coroutine ---------------
+        Total:     0
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      0
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:32:58.236][info] [#0:script\synapse\init.lua:16]: Synapse LSP entry
+[20:32:58.314][debug][#0:script\provider\client.lua:73]: Client init	{
+    capabilities = {
+        general = {
+            markdown = {
+                parser = "marked",
+                version = "1.1.0",
+            },
+            regularExpressions = {
+                engine = "ECMAScript",
+                version = "ES2020",
+            },
+        },
+        textDocument = {
+            codeAction = {
+                codeActionLiteralSupport = {
+                    codeActionKind = {
+                        valueSet = {
+                            [1] = "",
+                            [2] = "quickfix",
+                            [3] = "refactor",
+                            [4] = "refactor.extract",
+                            [5] = "refactor.inline",
+                            [6] = "refactor.rewrite",
+                            [7] = "source",
+                            [8] = "source.organizeImports",
+                        },
+                    },
+                },
+                dataSupport = true,
+                disabledSupport = true,
+                dynamicRegistration = true,
+                honorsChangeAnnotations = false,
+                isPreferredSupport = true,
+                resolveSupport = {
+                    properties = {
+                        [1] = "edit",
+                    },
+                },
+            },
+            codeLens = {
+                dynamicRegistration = true,
+            },
+            colorProvider = {
+                dynamicRegistration = true,
+            },
+            completion = {
+                completionItem = {
+                    commitCharactersSupport = true,
+                    deprecatedSupport = true,
+                    documentationFormat = {
+                        [1] = "markdown",
+                        [2] = "plaintext",
+                    },
+                    insertReplaceSupport = true,
+                    insertTextModeSupport = {
+                        valueSet = {
+                            [1] = 1,
+                            [2] = 2,
+                        },
+                    },
+                    preselectSupport = true,
+                    resolveSupport = {
+                        properties = {
+                            [1] = "documentation",
+                            [2] = "detail",
+                            [3] = "additionalTextEdits",
+                        },
+                    },
+                    snippetSupport = true,
+                    tagSupport = {
+                        valueSet = {
+                            [1] = 1,
+                        },
+                    },
+                },
+                completionItemKind = {
+                    valueSet = {
+                        [01] = 1,
+                        [02] = 2,
+                        [03] = 3,
+                        [04] = 4,
+                        [05] = 5,
+                        [06] = 6,
+                        [07] = 7,
+                        [08] = 8,
+                        [09] = 9,
+                        [10] = 10,
+                        [11] = 11,
+                        [12] = 12,
+                        [13] = 13,
+                        [14] = 14,
+                        [15] = 15,
+                        [16] = 16,
+                        [17] = 17,
+                        [18] = 18,
+                        [19] = 19,
+                        [20] = 20,
+                        [21] = 21,
+                        [22] = 22,
+                        [23] = 23,
+                        [24] = 24,
+                        [25] = 25,
+                    },
+                },
+                contextSupport = true,
+                dynamicRegistration = true,
+            },
+            declaration = {
+                dynamicRegistration = true,
+                linkSupport = true,
+            },
+            definition = {
+                dynamicRegistration = true,
+                linkSupport = true,
+            },
+            documentHighlight = {
+                dynamicRegistration = true,
+            },
+            documentLink = {
+                dynamicRegistration = true,
+                tooltipSupport = true,
+            },
+            documentSymbol = {
+                dynamicRegistration = true,
+                hierarchicalDocumentSymbolSupport = true,
+                symbolKind = {
+                    valueSet = {
+                        [01] = 1,
+                        [02] = 2,
+                        [03] = 3,
+                        [04] = 4,
+                        [05] = 5,
+                        [06] = 6,
+                        [07] = 7,
+                        [08] = 8,
+                        [09] = 9,
+                        [10] = 10,
+                        [11] = 11,
+                        [12] = 12,
+                        [13] = 13,
+                        [14] = 14,
+                        [15] = 15,
+                        [16] = 16,
+                        [17] = 17,
+                        [18] = 18,
+                        [19] = 19,
+                        [20] = 20,
+                        [21] = 21,
+                        [22] = 22,
+                        [23] = 23,
+                        [24] = 24,
+                        [25] = 25,
+                        [26] = 26,
+                    },
+                },
+                tagSupport = {
+                    valueSet = {
+                        [1] = 1,
+                    },
+                },
+            },
+            foldingRange = {
+                dynamicRegistration = true,
+                lineFoldingOnly = true,
+                rangeLimit = 5000,
+            },
+            formatting = {
+                dynamicRegistration = true,
+            },
+            hover = {
+                contentFormat = {
+                    [1] = "markdown",
+                    [2] = "plaintext",
+                },
+                dynamicRegistration = true,
+            },
+            implementation = {
+                dynamicRegistration = true,
+                linkSupport = true,
+            },
+            linkedEditingRange = {
+                dynamicRegistration = true,
+            },
+            onTypeFormatting = {
+                dynamicRegistration = true,
+            },
+            publishDiagnostics = {
+                codeDescriptionSupport = true,
+                dataSupport = true,
+                relatedInformation = true,
+                tagSupport = {
+                    valueSet = {
+                        [1] = 1,
+                        [2] = 2,
+                    },
+                },
+                versionSupport = false,
+            },
+            rangeFormatting = {
+                dynamicRegistration = true,
+            },
+            references = {
+                dynamicRegistration = true,
+            },
+            rename = {
+                dynamicRegistration = true,
+                honorsChangeAnnotations = true,
+                prepareSupport = true,
+                prepareSupportDefaultBehavior = 1,
+            },
+            selectionRange = {
+                dynamicRegistration = true,
+            },
+            semanticTokens = {
+                dynamicRegistration = true,
+                formats = {
+                    [1] = "relative",
+                },
+                multilineTokenSupport = false,
+                overlappingTokenSupport = false,
+                requests = {
+                    full = {
+                        delta = true,
+                    },
+                    range = true,
+                },
+                tokenModifiers = {
+                    [01] = "declaration",
+                    [02] = "definition",
+                    [03] = "readonly",
+                    [04] = "static",
+                    [05] = "deprecated",
+                    [06] = "abstract",
+                    [07] = "async",
+                    [08] = "modification",
+                    [09] = "documentation",
+                    [10] = "defaultLibrary",
+                },
+                tokenTypes = {
+                    [01] = "namespace",
+                    [02] = "type",
+                    [03] = "class",
+                    [04] = "enum",
+                    [05] = "interface",
+                    [06] = "struct",
+                    [07] = "typeParameter",
+                    [08] = "parameter",
+                    [09] = "variable",
+                    [10] = "property",
+                    [11] = "enumMember",
+                    [12] = "event",
+                    [13] = "function",
+                    [14] = "method",
+                    [15] = "macro",
+                    [16] = "keyword",
+                    [17] = "modifier",
+                    [18] = "comment",
+                    [19] = "string",
+                    [20] = "number",
+                    [21] = "regexp",
+                    [22] = "operator",
+                    [23] = "decorator",
+                },
+            },
+            signatureHelp = {
+                contextSupport = true,
+                dynamicRegistration = true,
+                signatureInformation = {
+                    activeParameterSupport = true,
+                    documentationFormat = {
+                        [1] = "markdown",
+                        [2] = "plaintext",
+                    },
+                    parameterInformation = {
+                        labelOffsetSupport = true,
+                    },
+                },
+            },
+            synchronization = {
+                dynamicRegistration = true,
+            },
+            typeDefinition = {
+                dynamicRegistration = true,
+                linkSupport = true,
+            },
+        },
+        window = {
+            showDocument = {
+                support = true,
+            },
+            showMessage = {
+                messageActionItem = {
+                    additionalPropertiesSupport = true,
+                },
+            },
+        },
+        workspace = {
+            applyEdit = true,
+            codeLens = {
+                refreshSupport = true,
+            },
+            executeCommand = {
+                dynamicRegistration = true,
+            },
+            semanticTokens = {
+                refreshSupport = true,
+            },
+            workspaceEdit = {
+                changeAnnotationSupport = {
+                    groupsOnLabel = true,
+                },
+                documentChanges = true,
+                failureHandling = "textOnlyTransactional",
+                normalizesLineEndings = true,
+                resourceOperations = {
+                    [1] = "create",
+                    [2] = "rename",
+                    [3] = "delete",
+                },
+            },
+            workspaceFolders = true,
+        },
+    },
+    clientInfo = {
+        name = "Monaco",
+        version = "1.69.0",
+    },
+    locale = "en-US",
+    trace = "off",
+}
+[20:32:58.314][info] [#0:script\language.lua:135]: VSC language: en-US
+[20:32:58.314][info] [#0:script\language.lua:136]: LS  language: en-us
+[20:32:59.189][info] [#0:script\synapse\init.lua:16]: Synapse LSP init
+[20:32:59.579][info] [#0:script\workspace\workspace.lua:32]: Workspace inited: 	nil
+[20:32:59.579][debug][#0:script\proto\proto.lua:131]: Method [initialize] takes [1.263]sec.
+[20:32:59.579][debug][#0:script\provider\completion.lua:26]: Enable completion.
+[20:32:59.595][debug][#0:script\provider\provider.lua:277]: didOpen	c:%5CUsers%5C12896%5CDownloads%5CSynapse-Beta-main%5CSynapse-Beta-main%5Cv3%5CBootstrapper%5Cworkspace%5C0.lua
+[20:32:59.595][debug][#0:script\provider\semantic-tokens.lua:32]: Enable semantic tokens.
+[20:32:59.923][info] [#0:script\synapse\init.lua:16]: Synapse LSP init
+[20:33:00.329][debug][#0:script\provider\semantic-tokens.lua:111]: Refresh semantic tokens.
+[20:33:00.329][debug][#0:script\proto\proto.lua:131]: Method [initialized] takes [0.745]sec.
+[20:33:00.329][debug][#0:script\proto\proto.lua:131]: Method [textDocument/didOpen] takes [0.735]sec.
+[20:33:00.329][info] [#0:script\workspace\workspace.lua:302]: Preload start.
+[20:33:00.329][info] [#0:script\workspace\workspace.lua:315]: Found 0 files.
+[20:33:00.329][info] [#0:script\workspace\workspace.lua:317]: Loaded 0/0 files
+[20:33:00.329][info] [#0:script\workspace\workspace.lua:326]: Preload finish.
+[20:33:00.329][warn] [#0:script\proto\proto.lua:99]: Response of [window/workDoneProgress/create] error [-32601]: Unhandled method window/workDoneProgress/create
+[20:33:00.345][debug][#0:script\provider\diagnostic.lua:386]: 全文诊断耗时：	0.014
+[20:33:58.908][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 36.828 MB
+        # 00 : 29.620 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     11
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      11
+    --------------- Cache ---------------
+        Total: 3
+        Dead:  2
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:34:58.611][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 37.138 MB
+        # 00 : 29.930 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     11
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      11
+    --------------- Cache ---------------
+        Total: 3
+        Dead:  2
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:35:59.126][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 34.957 MB
+        # 00 : 27.749 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     3
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      3
+    --------------- Cache ---------------
+        Total: 3
+        Dead:  2
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:36:58.579][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 35.275 MB
+        # 00 : 28.067 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     5
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      5
+    --------------- Cache ---------------
+        Total: 3
+        Dead:  2
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:37:59.079][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 35.584 MB
+        # 00 : 28.376 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     5
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      5
+    --------------- Cache ---------------
+        Total: 3
+        Dead:  2
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:38:58.533][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 33.283 MB
+        # 00 : 26.075 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     4
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      4
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:39:59.079][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 33.592 MB
+        # 00 : 26.385 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     4
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      4
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:40:58.533][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 33.903 MB
+        # 00 : 26.695 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     4
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      4
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:41:58.923][debug][#0:script\service\service.lua:136]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 34.212 MB
+        # 00 : 27.004 MB
+        # 01 : 1.802 MB
+        # 02 : 1.802 MB
+        # 03 : 1.802 MB
+        # 04 : 1.802 MB
+    --------------- Coroutine ---------------
+        Total:     4
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      4
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    --------------- Proto ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[20:42:16.298][warn] [#0:script\pub\report.lua:24]: Load proto error:	Disconnected!
